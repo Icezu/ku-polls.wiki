@@ -2,4 +2,3 @@ For the KU community who want to conduct surveys and polls open to the community
 
 Our product has a simple procedure for creating polls, and allows everyone to see the results of a poll or survey.
 
-[[Home]]
