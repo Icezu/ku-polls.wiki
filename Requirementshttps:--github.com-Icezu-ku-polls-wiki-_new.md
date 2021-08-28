@@ -1,5 +1,5 @@
 ## Requirements
-1. The poll result can be viewed by everyone after the poll has closed.
+1. The poll result can be viewed by everyone at any time.
 2. Voting is not allowed if the poll has already closed.
 3. The poll owner can set the date range for a poll.
 4. The poll questions are multiple-choice, where the visitor selects a choice from a list of choices.
