@@ -4,6 +4,6 @@
 3. The poll owner can set the date range for a poll.
 4. The poll questions are multiple-choice, where the visitor selects a choice from a list of choices.
 5. Modifying a previous submission by a web visitor is allowed if the poll hasn't closed.
-6. A poll is not visible to web visitor before the opening date.
+6. A poll is not visible to web visitor before opening date of the poll.
 7. The web visitors can view all available polls.
 8. The poll opening and closing date is optional.
