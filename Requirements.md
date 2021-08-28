@@ -6,4 +6,4 @@
 5. Viewing and modifying a previous submission by a web visitor is allowed if the poll hasn't closed.
 6. A poll is not visible to web visitor before the opening date.
 7. The web visitor can view all available polls.
-8. The poll opening and closing date is applied in every poll.
+8. The poll opening and closing date is optional in every poll.
